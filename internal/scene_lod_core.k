@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_lod_core;
 
 import std;
 
