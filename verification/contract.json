@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 细节等级(LOD)距离选择器，校验严格递增距离阈值表并选出匹配 LOD 层级，拒绝无序阈值与负距离。",
+  "domain": "距离值(-5..120)与有序/无序阈值表共 24 组 LOD 选择验证。",
+  "mutant": [
+    "        if thresholds[i] <= thresholds[i - 1] {",
+    "        if thresholds[i] < thresholds[i - 1] {"
+  ]
+}
