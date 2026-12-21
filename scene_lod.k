@@ -10,7 +10,7 @@ struct LodResult {
     max_level: i64  = 0,
 }
 
-fn lod_diagnostic(rc: i64) -> const u8[:] {
+inline fn lod_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative_distance"; }
     if rc == 2 { return "empty_threshold_table"; }
@@ -18,7 +18,7 @@ fn lod_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn select_level(thresholds: const i64[:], dist: i64) -> LodResult {
+inline fn select_level(thresholds: const i64[:], dist: i64) -> LodResult {
     if dist < 0 {
         return LodResult { ok: false, rc: 1, .. };
     }
